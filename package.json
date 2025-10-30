@@ -1,0 +1,20 @@
+{
+  "name": "web-ui-automation-advance-part-2",
+  "version": "1.0.0",
+  "description": "Web UI Automation Advance Part 2 - Mocha + Selenium + Visual Test",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha --timeout 60000"
+  },
+  "dependencies": {
+    "chai": "^4.4.1",
+    "fs-extra": "^11.2.0",
+    "mocha": "^10.4.0",
+    "pixelmatch": "^5.3.0",
+    "pngjs": "^7.0.0",
+    "selenium-webdriver": "^4.23.0"
+  },
+  "devDependencies": {
+    "chromedriver": "^141.0.6"
+  }
+}
